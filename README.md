@@ -13,6 +13,10 @@ An end-to-end computer vision and OCR pipeline for extracting technical features
 
 ---
 
+![CAD OCR Feature Extraction](assets/teaser-cad-ocr.jpg)
+
+---
+
 ## Pipeline Architecture
 
 ```mermaid
