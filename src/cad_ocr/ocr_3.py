@@ -447,7 +447,7 @@ class OCR():
             draw_information_list[int(floor_str)] = extract_dict
             
             # Upgrade version            with open(os.path.join(self.path_gen_grid,f'gen_{idx}.png'), mode = 'rb') as file:
-                img_byte_arr = file.read()
+                # img_byte_arr = file.read()
 
             
             draw_words, draw_boxes = ocr_azure_cad(concat_image_pil.copy(), self.computervision_client)
